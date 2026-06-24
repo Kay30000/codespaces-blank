@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Drops Holding</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <section class="hud hud-top" aria-label="Game status">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">💧</span>
+          <span class="brand-title">DROPS HOLDING</span>
+        </div>
+        <div class="status-row">
+          <div class="stat">
+            <span class="stat-label">Timer</span>
+            <span class="stat-value" id="timer">60</span>
+          </div>
+          <div class="stat">
+            <span class="stat-label">Water</span>
+            <span class="stat-value" id="water">0</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="playfield" class="playfield" aria-label="Game board">
+        <div class="goal-text">
+          <div>1 GOAL</div>
+          <div>20 DROPLETS</div>
+        </div>
+
+        <div class="action-banner" id="banner">
+          <div class="banner-line-1">STORM</div>
+          <div class="banner-line-2">COLLECTION!</div>
+        </div>
+
+        <div class="edge edge-left" aria-hidden="true"></div>
+        <div class="edge edge-right" aria-hidden="true"></div>
+
+        <div class="player-hint hint-left" aria-hidden="true">←</div>
+        <div class="player-hint hint-right" aria-hidden="true">→</div>
+        <div class="player" id="player" aria-label="Player"></div>
+
+        <div class="overlay hidden" id="overlay" role="dialog" aria-modal="true" aria-labelledby="resultTitle">
+          <div class="overlay-card">
+            <h1 id="resultTitle">You Win!</h1>
+            <p id="resultMessage">Final score: 20</p>
+            <p class="overlay-subtext" id="resultHint">Press restart to play again.</p>
+            <button id="restartButton" class="restart-button">Restart</button>
+          </div>
+        </div>
+      </section>
+
+      <footer class="hud hud-bottom" aria-label="Score area">
+        <div class="score-row">
+          <span class="score-label">SCORE:</span>
+          <span class="score-value" id="score">0</span>
+        </div>
+        <div class="controls-note">Use the left and right arrow keys to move. Catch clean droplets and avoid polluted ones.</div>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
